@@ -1,0 +1,402 @@
+{
+  "major_arcana": [
+    {
+      "name": "The Fool",
+      "upright": "New beginnings, spontaneity, innocence.",
+      "reversed": "Recklessness, hesitation, poor judgement."
+    },
+    {
+      "name": "The Magician",
+      "upright": "Manifestation, power, skill.",
+      "reversed": "Manipulation, illusion, poor planning."
+    },
+    {
+      "name": "The High Priestess",
+      "upright": "Intuition, mystery, inner voice.",
+      "reversed": "Secrets, blocked intuition."
+    },
+    {
+      "name": "The Empress",
+      "upright": "Fertility, abundance, nurturing.",
+      "reversed": "Dependence, creative block."
+    },
+    {
+      "name": "The Emperor",
+      "upright": "Authority, structure, stability.",
+      "reversed": "Domination, rigidity."
+    },
+    {
+      "name": "The Hierophant",
+      "upright": "Tradition, spirituality, conformity.",
+      "reversed": "Rebellion, unconventionality."
+    },
+    {
+      "name": "The Lovers",
+      "upright": "Love, harmony, choices.",
+      "reversed": "Imbalance, bad choices."
+    },
+    {
+      "name": "The Chariot",
+      "upright": "Willpower, success, direction.",
+      "reversed": "Lack of control, aggression."
+    },
+    {
+      "name": "Strength",
+      "upright": "Courage, inner strength, compassion.",
+      "reversed": "Self‑doubt, insecurity."
+    },
+    {
+      "name": "The Hermit",
+      "upright": "Introspection, wisdom, solitude.",
+      "reversed": "Loneliness, withdrawal."
+    },
+    {
+      "name": "Wheel of Fortune",
+      "upright": "Luck, cycles, fortune.",
+      "reversed": "Bad luck, resistance to change."
+    },
+    {
+      "name": "Justice",
+      "upright": "Fairness, truth, law.",
+      "reversed": "Dishonesty, unfairness."
+    },
+    {
+      "name": "The Hanged Man",
+      "upright": "Pause, surrender, new perspective.",
+      "reversed": "Delay, resistance."
+    },
+    {
+      "name": "Death",
+      "upright": "Transformation, endings, rebirth.",
+      "reversed": "Fear of change, stagnation."
+    },
+    {
+      "name": "Temperance",
+      "upright": "Balance, moderation, patience.",
+      "reversed": "Imbalance, excess."
+    },
+    {
+      "name": "The Devil",
+      "upright": "Addiction, materialism, bondage.",
+      "reversed": "Freedom, release."
+    },
+    {
+      "name": "The Tower",
+      "upright": "Sudden change, upheaval.",
+      "reversed": "Avoiding disaster, fear of change."
+    },
+    {
+      "name": "The Star",
+      "upright": "Hope, renewal, inspiration.",
+      "reversed": "Lack of faith, discouragement."
+    },
+    {
+      "name": "The Moon",
+      "upright": "Illusion, fear, subconscious.",
+      "reversed": "Clarity, understanding."
+    },
+    {
+      "name": "The Sun",
+      "upright": "Joy, success, vitality.",
+      "reversed": "Temporary sadness, delays."
+    },
+    {
+      "name": "Judgement",
+      "upright": "Awakening, judgement, rebirth.",
+      "reversed": "Self‑doubt, refusal to listen."
+    },
+    {
+      "name": "The World",
+      "upright": "Completion, accomplishment.",
+      "reversed": "Incomplete goals, stagnation."
+    }
+  ],
+  "wands": [
+    {
+      "name": "Ace of Wands",
+      "upright": "Inspiration, new opportunities.",
+      "reversed": "Delays, lack of passion."
+    },
+    {
+      "name": "Two of Wands",
+      "upright": "Planning, decisions.",
+      "reversed": "Fear of change."
+    },
+    {
+      "name": "Three of Wands",
+      "upright": "Expansion, foresight.",
+      "reversed": "Delays, obstacles."
+    },
+    {
+      "name": "Four of Wands",
+      "upright": "Celebration, harmony.",
+      "reversed": "Tension, lack of support."
+    },
+    {
+      "name": "Five of Wands",
+      "upright": "Conflict, competition.",
+      "reversed": "Avoiding conflict."
+    },
+    {
+      "name": "Six of Wands",
+      "upright": "Victory, recognition.",
+      "reversed": "Ego, lack of success."
+    },
+    {
+      "name": "Seven of Wands",
+      "upright": "Defense, perseverance.",
+      "reversed": "Giving up, overwhelm."
+    },
+    {
+      "name": "Eight of Wands",
+      "upright": "Speed, progress.",
+      "reversed": "Delays, frustration."
+    },
+    {
+      "name": "Nine of Wands",
+      "upright": "Resilience, boundaries.",
+      "reversed": "Fatigue, defensiveness."
+    },
+    {
+      "name": "Ten of Wands",
+      "upright": "Burden, responsibility.",
+      "reversed": "Release, burnout."
+    },
+    {
+      "name": "Page of Wands",
+      "upright": "Enthusiasm, exploration.",
+      "reversed": "Lack of direction."
+    },
+    {
+      "name": "Knight of Wands",
+      "upright": "Energy, adventure.",
+      "reversed": "Impulsiveness, delays."
+    },
+    {
+      "name": "Queen of Wands",
+      "upright": "Confidence, independence.",
+      "reversed": "Insecurity, jealousy."
+    },
+    {
+      "name": "King of Wands",
+      "upright": "Leadership, vision.",
+      "reversed": "Impulsiveness, arrogance."
+    }
+  ],
+  "cups": [
+    {
+      "name": "Ace of Cups",
+      "upright": "Love, new feelings.",
+      "reversed": "Emotional block."
+    },
+    {
+      "name": "Two of Cups",
+      "upright": "Partnership, attraction.",
+      "reversed": "Breakups, imbalance."
+    },
+    {
+      "name": "Three of Cups",
+      "upright": "Friendship, celebration.",
+      "reversed": "Overindulgence."
+    },
+    {
+      "name": "Four of Cups",
+      "upright": "Apathy, contemplation.",
+      "reversed": "Awakening."
+    },
+    {
+      "name": "Five of Cups",
+      "upright": "Loss, grief.",
+      "reversed": "Acceptance, healing."
+    },
+    {
+      "name": "Six of Cups",
+      "upright": "Memories, innocence.",
+      "reversed": "Living in the past."
+    },
+    {
+      "name": "Seven of Cups",
+      "upright": "Choices, illusions.",
+      "reversed": "Clarity, focus."
+    },
+    {
+      "name": "Eight of Cups",
+      "upright": "Walking away, transition.",
+      "reversed": "Fear of change."
+    },
+    {
+      "name": "Nine of Cups",
+      "upright": "Contentment, satisfaction.",
+      "reversed": "Overindulgence."
+    },
+    {
+      "name": "Ten of Cups",
+      "upright": "Harmony, happiness.",
+      "reversed": "Disconnection."
+    },
+    {
+      "name": "Page of Cups",
+      "upright": "Creativity, intuition.",
+      "reversed": "Emotional immaturity."
+    },
+    {
+      "name": "Knight of Cups",
+      "upright": "Romance, charm.",
+      "reversed": "Unrealistic expectations."
+    },
+    {
+      "name": "Queen of Cups",
+      "upright": "Compassion, calm.",
+      "reversed": "Smothering, insecurity."
+    },
+    {
+      "name": "King of Cups",
+      "upright": "Control, balance.",
+      "reversed": "Emotional manipulation."
+    }
+  ],
+  "swords": [
+    {
+      "name": "Ace of Swords",
+      "upright": "Clarity, truth.",
+      "reversed": "Confusion, chaos."
+    },
+    {
+      "name": "Two of Swords",
+      "upright": "Stalemate, difficult choices.",
+      "reversed": "Indecision."
+    },
+    {
+      "name": "Three of Swords",
+      "upright": "Heartbreak, sorrow.",
+      "reversed": "Recovery."
+    },
+    {
+      "name": "Four of Swords",
+      "upright": "Rest, recovery.",
+      "reversed": "Restlessness."
+    },
+    {
+      "name": "Five of Swords",
+      "upright": "Conflict, tension.",
+      "reversed": "Resolution."
+    },
+    {
+      "name": "Six of Swords",
+      "upright": "Transition, change.",
+      "reversed": "Resistance."
+    },
+    {
+      "name": "Seven of Swords",
+      "upright": "Deception, strategy.",
+      "reversed": "Confession."
+    },
+    {
+      "name": "Eight of Swords",
+      "upright": "Restriction, fear.",
+      "reversed": "Release."
+    },
+    {
+      "name": "Nine of Swords",
+      "upright": "Anxiety, worry.",
+      "reversed": "Hope."
+    },
+    {
+      "name": "Ten of Swords",
+      "upright": "Endings, defeat.",
+      "reversed": "Recovery."
+    },
+    {
+      "name": "Page of Swords",
+      "upright": "Curiosity, new ideas.",
+      "reversed": "Gossip."
+    },
+    {
+      "name": "Knight of Swords",
+      "upright": "Ambition, action.",
+      "reversed": "Hastiness."
+    },
+    {
+      "name": "Queen of Swords",
+      "upright": "Independence, clarity.",
+      "reversed": "Coldness."
+    },
+    {
+      "name": "King of Swords",
+      "upright": "Authority, truth.",
+      "reversed": "Manipulation."
+    }
+  ],
+  "pentacles": [
+    {
+      "name": "Ace of Pentacles",
+      "upright": "Opportunity, prosperity.",
+      "reversed": "Missed chance."
+    },
+    {
+      "name": "Two of Pentacles",
+      "upright": "Balance, adaptability.",
+      "reversed": "Imbalance."
+    },
+    {
+      "name": "Three of Pentacles",
+      "upright": "Teamwork, skill.",
+      "reversed": "Lack of collaboration."
+    },
+    {
+      "name": "Four of Pentacles",
+      "upright": "Security, control.",
+      "reversed": "Greed, release."
+    },
+    {
+      "name": "Five of Pentacles",
+      "upright": "Hardship, loss.",
+      "reversed": "Recovery."
+    },
+    {
+      "name": "Six of Pentacles",
+      "upright": "Generosity, charity.",
+      "reversed": "Strings attached."
+    },
+    {
+      "name": "Seven of Pentacles",
+      "upright": "Patience, investment.",
+      "reversed": "Wasted effort."
+    },
+    {
+      "name": "Eight of Pentacles",
+      "upright": "Skill, mastery.",
+      "reversed": "Laziness."
+    },
+    {
+      "name": "Nine of Pentacles",
+      "upright": "Luxury, independence.",
+      "reversed": "Overspending."
+    },
+    {
+      "name": "Ten of Pentacles",
+      "upright": "Wealth, legacy.",
+      "reversed": "Financial loss."
+    },
+    {
+      "name": "Page of Pentacles",
+      "upright": "Ambition, opportunity.",
+      "reversed": "Lack of progress."
+    },
+    {
+      "name": "Knight of Pentacles",
+      "upright": "Hard work, routine.",
+      "reversed": "Stubbornness."
+    },
+    {
+      "name": "Queen of Pentacles",
+      "upright": "Practicality, comfort.",
+      "reversed": "Imbalance in home life."
+    },
+    {
+      "name": "King of Pentacles",
+      "upright": "Stability, abundance.",
+      "reversed": "Greed, indulgence."
+    }
+  ]
+}

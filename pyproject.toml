@@ -1,0 +1,14 @@
+[project]
+name = "tarotagent"
+version = "0.1.0"
+description = "add your description here"
+readme = "readme.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gigachat>=0.1.43",
+    "langchain>=0.3.27",
+    "langchain-gigachat>=0.3.12",
+    "langfuse>=3.10.5",
+    "langgraph>=1.0.1",
+    "python-dotenv>=1.2.1",
+]
